@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Excluir conta · Lobi Estudos</title>
+<meta name="description" content="Como excluir sua conta do Lobi Estudos e apagar seus dados, pelo app ou por esta página.">
+<meta name="theme-color" content="#7a45ff">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../img/icone-512.png">
+<link rel="stylesheet" href="../estilo.css">
+<meta property="og:title" content="Excluir conta · Lobi Estudos">
+<meta property="og:description" content="Como excluir sua conta do Lobi Estudos e apagar seus dados, pelo app ou por esta página.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://lipyntj-create.github.io/lobi-estudos/excluir-conta/">
+<link rel="canonical" href="https://lipyntj-create.github.io/lobi-estudos/excluir-conta/">
+<meta property="og:image" content="https://lipyntj-create.github.io/lobi-estudos/img/destaque.png">
+</head>
+<body class="p-texto p-excluir">
+<header class="topo">
+  <a class="marca" href="../" aria-label="Lobi Estudos: página inicial"><img src="../img/logo.png" alt="Lobi Estudos" width="180" height="42"></a>
+  <nav aria-label="Páginas">
+    <a href="../privacidade/">Privacidade</a>
+    <a href="../termos/">Termos</a>
+    <a href="../excluir-conta/">Excluir conta</a>
+  </nav>
+</header>
+<main>
+
+<article class="texto excluir">
+  <h1>Excluir sua conta</h1>
+  <p class="lead">Você pode excluir sua conta do Lobi Estudos quando quiser, de graça. Isso apaga seu perfil, seu progresso, suas redações e suas mensagens, e não dá para desfazer.</p>
+
+  <h2>Pelo app</h2>
+  <p>Abra o Lobi Estudos e vá em <b>Menu › Configurações › Conta › Excluir conta</b>.</p>
+
+  <h2>Por aqui, sem o app</h2>
+  <noscript><p class="aviso">Esta parte precisa do JavaScript ligado no navegador.</p></noscript>
+
+  <div id="passo-entrar" class="caixa" hidden>
+    <p>Entre com a mesma conta que você usa no app.</p>
+    <form id="form-entrar" novalidate>
+      <label>E-mail<input type="email" id="email" autocomplete="email" required></label>
+      <label>Senha<input type="password" id="senha" autocomplete="current-password" required></label>
+      <p id="erro-entrar" class="erro" role="alert" hidden></p>
+      <button type="submit" class="btn" id="btn-entrar">Entrar</button>
+    </form>
+    <div class="ou"><span>ou</span></div>
+    <button type="button" class="btn branco" id="btn-google"><svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path fill="#4285f4" d="M22.6 12.3c0-.8-.1-1.5-.2-2.3H12v4.3h5.9a5 5 0 0 1-2.2 3.3v2.8h3.6c2.1-1.9 3.3-4.8 3.3-8.1Z"/><path fill="#34a853" d="M12 23c3 0 5.5-1 7.3-2.7l-3.6-2.8c-1 .7-2.2 1.1-3.7 1.1-2.9 0-5.3-1.9-6.2-4.5H2.1v2.9A11 11 0 0 0 12 23Z"/><path fill="#fbbc04" d="M5.8 14.1a6.6 6.6 0 0 1 0-4.2V7H2.1a11 11 0 0 0 0 10l3.7-2.9Z"/><path fill="#ea4335" d="M12 5.4c1.6 0 3.1.6 4.2 1.7l3.2-3.2A11 11 0 0 0 2.1 7l3.7 2.9C6.7 7.3 9.1 5.4 12 5.4Z"/></svg>Entrar com o Google</button>
+    <p class="miudo">Esqueceu a senha? Exclua pelo app ou fale com a gente pelo botão "Fale com a gente", no Menu do app.</p>
+  </div>
+
+  <div id="passo-confirmar" class="caixa" hidden>
+    <p>Você entrou como <b id="quem"></b>.</p>
+    <p>Ao excluir, apagamos:</p>
+    <ul>
+      <li>sua conta (e-mail e senha) e seu perfil;</li>
+      <li>seu progresso: respostas, XP, nível, ofensiva, Jornada, cartões e roupas do Lobi;</li>
+      <li>suas redações e as mensagens que você mandou pelo app.</li>
+    </ul>
+    <p class="miudo">O que a lei manda guardar (os registros de acesso, pelo Marco Civil da Internet) fica por 6 meses e depois é apagado. Todo o resto sai na hora ou em até 30 dias.</p>
+    <label class="check"><input type="checkbox" id="entendi"> Entendi que isso apaga tudo e não dá para desfazer.</label>
+    <p id="erro-excluir" class="erro" role="alert" hidden></p>
+    <button type="button" class="btn perigo" id="btn-excluir" disabled>Excluir minha conta</button>
+    <button type="button" class="link" id="btn-sair">Não sou eu, sair</button>
+  </div>
+
+  <div id="passo-feito" class="caixa feito" hidden>
+    <svg aria-hidden="true" class="lobi pequeno" class="capi capi-parado " data-humor="feliz" width="100" height="100" viewBox="0 0 120 124" aria-hidden="true"><style>.capi-boca-fala,.capi-lend-orbita,.capi-lend-cadente,.capi-lend-neve,.capi-lend-confete,.capi-lend-some{display:none}</style><ellipse cx="60" cy="119" rx="30" ry="4.5" fill="rgb(0 0 0 / 0.12)" class="capi-sombra"></ellipse><g class="capi-corpo"><g class="capi-cauda"><path d="M82 104 C100 108 116 94 112 70 C110 64 104 64 104 70 C104 86 96 94 82 96 Z" fill="#e2722f"></path><path d="M112 70 C110 64 104 64 104 70 C104 74 103.5 77 103 79 C107 79 110 78 112.5 76 C112.6 74 112.4 72 112 70 Z" fill="#fbecd6"></path></g><path d="M30 86 C30 70 90 70 90 86 L92 106 C92 117 28 117 28 106 Z" fill="#e2722f"></path><ellipse cx="60" cy="101" rx="19" ry="12" fill="#fbecd6"></ellipse><ellipse cx="45" cy="114" rx="9" ry="4.6" fill="#2b201d"></ellipse><ellipse cx="75" cy="114" rx="9" ry="4.6" fill="#2b201d"></ellipse><g fill="#2b201d"><ellipse cx="34" cy="96" rx="6" ry="9" transform="rotate(20 34 96)"></ellipse><ellipse cx="86" cy="96" rx="6" ry="9" transform="rotate(-20 86 96)"></ellipse></g><g class="capi-cabeca"><g><g transform="translate(36 36) scale(-1 1)"><path d="M-10 2 Q6 -6 24 -30 Q28 -36 21 -35 Q-6 -30 -20 -6 Z" fill="#e2722f"></path><path d="M-7 -2 Q6 -9 19 -28 Q-2 -25 -14 -8 Z" fill="#fbecd6"></path><path d="M24 -30 Q28 -36 21 -35 L18 -31 Q22 -29 24 -30 Z" fill="#2b201d"></path></g><g transform="translate(84 36) scale(1 1)"><path d="M-10 2 Q6 -6 24 -30 Q28 -36 21 -35 Q-6 -30 -20 -6 Z" fill="#e2722f"></path><path d="M-7 -2 Q6 -9 19 -28 Q-2 -25 -14 -8 Z" fill="#fbecd6"></path><path d="M24 -30 Q28 -36 21 -35 L18 -31 Q22 -29 24 -30 Z" fill="#2b201d"></path></g></g><rect x="21" y="26" width="78" height="62" rx="29" fill="#e2722f"></rect><g><path d="M30 70 Q40 88 60 88 Q80 88 90 70 Q84 82 60 83 Q36 82 30 70 Z" fill="#fbecd6"></path><path d="M47 61 Q60 54 73 61 Q72 74 60 77 Q48 74 47 61 Z" fill="#fbecd6"></path><path d="M54 58 Q60 55 66 58 L63.5 64 Q60 65 56.5 64 Z" fill="#b8541c" opacity="0.55"></path><ellipse cx="60" cy="66" rx="6.6" ry="4.6" fill="#2b201d"></ellipse><ellipse cx="58" cy="64.6" rx="2" ry="1.1" fill="#fff" opacity="0.5"></ellipse></g><ellipse cx="35" cy="63" rx="6" ry="4" fill="rgb(255 110 150 / 0.45)"></ellipse><ellipse cx="85" cy="63" rx="6" ry="4" fill="rgb(255 110 150 / 0.45)"></ellipse><g fill="none" stroke="#2a170a" stroke-width="3.4" stroke-linecap="round"><path d="M38 50 q6 -7 12 0"></path><path d="M70 50 q6 -7 12 0"></path></g><g transform="translate(0 2)"><path d="M54 73 q6 6 12 0" fill="none" stroke="#4a2a12" stroke-width="2.6" stroke-linecap="round"></path></g><g><path d="M42 22 h36 v9 q-18 6 -36 0 z" fill="#3d1fa3"></path><path d="M60 7 L97 19 L60 31 L23 19 Z" fill="#6a3df5" stroke="#2a1170" stroke-width="1.5" stroke-linejoin="round"></path><path d="M60 19 L88 24 V37" fill="none" stroke="#ffc229" stroke-width="2.2" stroke-linecap="round" class="capi-borla"></path><circle cx="88" cy="39" r="3.4" fill="#ffc229" class="capi-borla"></circle><circle cx="60" cy="19" r="2.4" fill="#ffc229"></circle></g></g></g></svg>
+    <h2>Conta excluída</h2>
+    <p>Sua conta e seus dados foram apagados. Se quiser voltar um dia, é só criar uma conta nova no app. Valeu por ter estudado com o Lobi!</p>
+  </div>
+
+  <p class="miudo">Mais detalhes na <a href="../privacidade/">Política de privacidade</a>.</p>
+</article>
+</main>
+<footer class="rodape">
+  <p><a href="../">Lobi Estudos</a> · <a href="../privacidade/">Política de privacidade</a> · <a href="../termos/">Termos de uso</a> · <a href="../excluir-conta/">Excluir conta</a></p>
+  <p>Fale com a gente pelo botão "Fale com a gente", no Menu do app.</p>
+  <p class="miudo">Não temos ligação com o INEP nem com o Ministério da Educação. As questões oficiais do ENEM são do INEP e aparecem com o ano da prova, para fins educativos. © 2026 Lobi Estudos.</p>
+</footer>
+<script src="../excluir.js" defer></script>
+</body>
+</html>
